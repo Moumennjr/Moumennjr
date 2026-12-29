@@ -39,18 +39,10 @@ I'm interested in backend architecture, distributed systems, and AI/LLM engineer
 - [**Multi-Agent Research System**](https://github.com/Moumennjr/langchain-multi-agent-research-system) — experiments with multi-agent research workflows.
 - [**CI/CD Lab**](https://github.com/Moumennjr/abdelmoumen-nedjar-cicd-lab) — GitHub Actions pipeline using Pytest and GitHub Container Registry.
 
-## GitHub Metrics
+## Isometric contributions
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Moumennjr/Moumennjr/metrics-output/metrics.svg" alt="GitHub profile metrics with an isometric contribution calendar" width="100%" />
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Moumennjr/Moumennjr/main/dist/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Moumennjr/Moumennjr/main/dist/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Moumennjr/Moumennjr/main/dist/github-contribution-grid-snake.svg" alt="Animated snake moving through my GitHub contribution grid" width="100%" />
-</picture>
+<img src="https://raw.githubusercontent.com/Moumennjr/Moumennjr/metrics-output/metrics.svg" alt="Isometric GitHub contribution calendar" width="100%" />
 
 </div>

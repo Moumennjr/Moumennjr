@@ -21,21 +21,14 @@ jobs:
           output_action: commit
           committer_branch: metrics-output
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: ""
           config_display: large
           config_animations: yes
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
-          plugin_habits: yes
-          plugin_habits_charts: yes
-          plugin_habits_facts: yes
-          plugin_languages: yes
-          plugin_languages_limit: 8
-          plugin_languages_details: percentage
-          plugin_activity: yes
-          plugin_activity_limit: 5
-          plugin_topics: yes
-          plugin_topics_mode: mastered
-          plugin_topics_limit: 12
-          plugin_repositories: yes
-          plugin_repositories_featured: Moumennjr/ecomAssistant, Moumennjr/langchain-multi-agent-research-system, Moumennjr/abdelmoumen-nedjar-cicd-lab
+          extras_css: |
+            path[fill="#ebedf0"] { fill: #161b22 !important; }
+            path[fill="#9be9a8"] { fill: #0e4429 !important; }
+            path[fill="#40c463"] { fill: #006d32 !important; }
+            path[fill="#30a14e"] { fill: #26a641 !important; }
+            path[fill="#216e39"] { fill: #39d353 !important; }
