@@ -25,29 +25,13 @@ I'm interested in backend architecture, distributed systems, and AI/LLM engineer
 
 ## Tech I work with
 
-**Backend & data**<br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" alt="Express" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white" alt="Prisma" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis" />
+<div align="center">
 
-**Frontend & mobile**<br>
-<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React Native" />
-<img src="https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white" alt="Expo" />
+[![Tech stack icons](https://skillicons.dev/icons?i=ts,js,nodejs,express,py,postgres,prisma,redis,react,nextjs,tailwind,docker,git,figma&perline=7)](https://skillicons.dev)
 
-**AI & tools**<br>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logoColor=white" alt="LangGraph" />
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat&logo=googlegemini&logoColor=white" alt="Gemini API" />
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white" alt="Figma" />
+**Also:** React Native · Expo · LangGraph · Gemini API
+
+</div>
 
 ## Selected projects
 
@@ -55,15 +39,18 @@ I'm interested in backend architecture, distributed systems, and AI/LLM engineer
 - [**Multi-Agent Research System**](https://github.com/Moumennjr/langchain-multi-agent-research-system) — experiments with multi-agent research workflows.
 - [**CI/CD Lab**](https://github.com/Moumennjr/abdelmoumen-nedjar-cicd-lab) — GitHub Actions pipeline using Pytest and GitHub Container Registry.
 
-## GitHub
+## GitHub Metrics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Moumennjr&show_icons=true&theme=tokyonight&hide_border=true" alt="Moumen's GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moumennjr&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages" />
+<img src="https://raw.githubusercontent.com/Moumennjr/Moumennjr/metrics-output/metrics.svg" alt="GitHub profile metrics with an isometric contribution calendar" width="100%" />
 
 <br>
 
-<img src="https://streak-stats.demolab.com/?user=Moumennjr&theme=tokyonight&hide_border=true" alt="Moumen's GitHub streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Moumennjr/Moumennjr/main/dist/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Moumennjr/Moumennjr/main/dist/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Moumennjr/Moumennjr/main/dist/github-contribution-grid-snake.svg" alt="Animated snake moving through my GitHub contribution grid" width="100%" />
+</picture>
 
 </div>
